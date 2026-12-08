@@ -1,0 +1,86 @@
+{
+ "duration_s": 64.491,
+ "flash": [
+  122,
+  126
+ ],
+ "fps": 30,
+ "note": "1 hook two ponds above village, 2 ordinary summer lunch, 3 fluorite mine tailings, 4 two steep dams stacked, 5 warnings unanswered board, 6 drainage pipe sagged trapped, 7 pressure seep softens bank, 8 sandcastle analogy soak/slump, 9 upper then lower dam give way empty channel, 10 mud wave 90km/h, 11 Avisio River 268 died settles, 12 families memorial golden candles, 13 investigators warning board, 14 rebuilt foundation teaches, 15 green valley names remain remember golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 122
+  },
+  {
+   "id": 2,
+   "a": 122,
+   "b": 255
+  },
+  {
+   "id": 3,
+   "a": 255,
+   "b": 376
+  },
+  {
+   "id": 4,
+   "a": 376,
+   "b": 479
+  },
+  {
+   "id": 5,
+   "a": 479,
+   "b": 584
+  },
+  {
+   "id": 6,
+   "a": 584,
+   "b": 716
+  },
+  {
+   "id": 7,
+   "a": 716,
+   "b": 824
+  },
+  {
+   "id": 8,
+   "a": 824,
+   "b": 922
+  },
+  {
+   "id": 9,
+   "a": 922,
+   "b": 1061
+  },
+  {
+   "id": 10,
+   "a": 1061,
+   "b": 1170
+  },
+  {
+   "id": 11,
+   "a": 1170,
+   "b": 1311
+  },
+  {
+   "id": 12,
+   "a": 1311,
+   "b": 1446
+  },
+  {
+   "id": 13,
+   "a": 1446,
+   "b": 1585
+  },
+  {
+   "id": 14,
+   "a": 1585,
+   "b": 1706
+  },
+  {
+   "id": 15,
+   "a": 1706,
+   "b": 1935
+  }
+ ]
+}

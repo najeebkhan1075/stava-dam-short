@@ -1,0 +1,161 @@
+{
+ "full_duration": 64.490875,
+ "sentence_sum_raw": 71.77671,
+ "scale": 0.8984930487897816,
+ "sentences": [
+  {
+   "sentence": "Two quiet ponds above an Italian village held back a mountain of mine waste.",
+   "start": 0.0,
+   "end": 4.062,
+   "duration": 4.062,
+   "words": 14
+  },
+  {
+   "sentence": "On the nineteenth of July, nineteen eighty-five, Stava was having an ordinary summer lunch.",
+   "start": 4.062,
+   "end": 8.496,
+   "duration": 4.434,
+   "words": 14
+  },
+  {
+   "sentence": "Above it, a fluorite mine washed its crushed rock, leaving grey sludge called tailings.",
+   "start": 8.496,
+   "end": 12.531,
+   "duration": 4.035,
+   "words": 14
+  },
+  {
+   "sentence": "That sludge settled behind two steep earth dams, one stacked above the other.",
+   "start": 12.531,
+   "end": 15.954,
+   "duration": 3.423,
+   "words": 13
+  },
+  {
+   "sentence": "Warnings had said the upper slope was too steep, and its safety margin too small.",
+   "start": 15.954,
+   "end": 19.456,
+   "duration": 3.503,
+   "words": 15
+  },
+  {
+   "sentence": "Under the weight, a drainage pipe sagged.",
+   "start": 19.456,
+   "end": 21.548,
+   "duration": 2.092,
+   "words": 7
+  },
+  {
+   "sentence": "Water that should have escaped stayed trapped.",
+   "start": 21.548,
+   "end": 23.852,
+   "duration": 2.305,
+   "words": 7
+  },
+  {
+   "sentence": "Pressure crept through the bank, turning firm-looking earth soft from inside.",
+   "start": 23.852,
+   "end": 27.461,
+   "duration": 3.609,
+   "words": 11
+  },
+  {
+   "sentence": "It was like a sandcastle wall soaked until it stopped behaving like a wall.",
+   "start": 27.461,
+   "end": 30.724,
+   "duration": 3.263,
+   "words": 14
+  },
+  {
+   "sentence": "Just after midday, the upper dam gave way.",
+   "start": 30.724,
+   "end": 33.189,
+   "duration": 2.464,
+   "words": 8
+  },
+  {
+   "sentence": "Thirty seconds later, the lower dam followed.",
+   "start": 33.189,
+   "end": 35.36,
+   "duration": 2.171,
+   "words": 7
+  },
+  {
+   "sentence": "A wave of mud, sand and water raced downhill at ninety kilometres an hour.",
+   "start": 35.36,
+   "end": 38.996,
+   "duration": 3.636,
+   "words": 14
+  },
+  {
+   "sentence": "In minutes it reached the Avisio River, four kilometres away.",
+   "start": 38.996,
+   "end": 41.78,
+   "duration": 2.784,
+   "words": 10
+  },
+  {
+   "sentence": "Two hundred and sixty-eight people died.",
+   "start": 41.78,
+   "end": 43.685,
+   "duration": 1.905,
+   "words": 6
+  },
+  {
+   "sentence": "No joke belongs here.",
+   "start": 43.685,
+   "end": 45.111,
+   "duration": 1.426,
+   "words": 4
+  },
+  {
+   "sentence": "Behind that number were families, neighbours, and a village at lunch.",
+   "start": 45.111,
+   "end": 48.188,
+   "duration": 3.077,
+   "words": 11
+  },
+  {
+   "sentence": "Investigators found poor maintenance and warnings unanswered.",
+   "start": 48.188,
+   "end": 51.158,
+   "duration": 2.97,
+   "words": 7
+  },
+  {
+   "sentence": "Ten people were later convicted.",
+   "start": 51.158,
+   "end": 52.823,
+   "duration": 1.666,
+   "words": 5
+  },
+  {
+   "sentence": "Stava was rebuilt, and a foundation now teaches why warnings must never be filed away.",
+   "start": 52.823,
+   "end": 56.858,
+   "duration": 4.035,
+   "words": 15
+  },
+  {
+   "sentence": "The ponds are gone.",
+   "start": 56.858,
+   "end": 58.338,
+   "duration": 1.479,
+   "words": 4
+  },
+  {
+   "sentence": "The valley is green again, but the names remain.",
+   "start": 58.338,
+   "end": 61.121,
+   "duration": 2.784,
+   "words": 9
+  },
+  {
+   "sentence": "Remember them, and never let a quiet dam be mistaken for a safe one.",
+   "start": 61.121,
+   "end": 64.491,
+   "duration": 3.369,
+   "words": 14
+  }
+ ]
+}
